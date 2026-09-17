@@ -39,14 +39,10 @@
             "id": "4d334cdc0efc12c2",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Places/Bryndemere.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Bryndemere"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ],
@@ -128,7 +124,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Places/Bryndemere.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -217,15 +212,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4c4019d8272aadef",
+  "active": "4d334cdc0efc12c2",
   "lastOpenFiles": [
-    "Bounty Board.md",
+    "Chapters/Chapter 8.md",
     "Places/Bryndemere.md",
+    "Bounty Board.md",
     "Party Members/Vosvos.md",
     "conflict-files-obsidian-git.md",
     "Pictures/Sister M.png",
     "Untitled.canvas",
-    "Chapter 8.md",
     "Insert character name later.md",
     "NPC/Shortcake.md",
     "NPC/Broxas Kane.md",

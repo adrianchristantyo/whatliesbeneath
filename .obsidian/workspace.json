@@ -4,30 +4,26 @@
     "type": "split",
     "children": [
       {
-        "id": "3f7f6529f5b724aa",
+        "id": "b4a55bdbe7a3bd5d",
         "type": "tabs",
         "children": [
           {
-            "id": "ca80238876da5a96",
+            "id": "8da479bfc8076d4e",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Insert character name later.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Insert character name later"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Vista gráfica"
             }
           },
           {
-            "id": "2378d55c5024c4dc",
+            "id": "93d6fa0ff196aa39",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Chapter 8.md",
+                "file": "Chapters/Chapter 8.md",
                 "mode": "source",
                 "source": false
               },
@@ -36,17 +32,35 @@
             }
           },
           {
-            "id": "4d334cdc0efc12c2",
+            "id": "33e5ebe82671008f",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Chapters/Chapter 8.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Chapter 8"
+            }
+          },
+          {
+            "id": "104d4638fae7b2b5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Chapter 9.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Chapter 9"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -71,7 +85,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Files"
+              "title": "Explorador de archivos"
             }
           },
           {
@@ -124,6 +138,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Test.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -193,8 +208,19 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
+          },
+          {
+            "id": "32c2b0452888ab17",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -202,61 +228,63 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Open quick switcher": false,
-      "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
-      "command-palette:Open command palette": false,
-      "bases:Create new base": false,
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false,
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4d334cdc0efc12c2",
+  "active": "104d4638fae7b2b5",
   "lastOpenFiles": [
+    "NPC/Proxor.md",
+    "Chapter 9.md",
     "Chapters/Chapter 8.md",
-    "Places/Bryndemere.md",
-    "Bounty Board.md",
     "Party Members/Vosvos.md",
-    "conflict-files-obsidian-git.md",
-    "Pictures/Sister M.png",
-    "Untitled.canvas",
-    "Insert character name later.md",
+    "Sin título.md",
+    "Places/Riften.md",
+    "Places/Mossmere.md",
+    "Places/Monastery of Torben.md",
+    "Places/Bryndemere.md",
+    "Places/Aston.md",
+    "Chapter 8.md",
     "NPC/Shortcake.md",
-    "NPC/Broxas Kane.md",
-    "Items/Bear fur.md",
-    "Items/gold coins.md",
-    "NPC/'Jacob'.md",
-    "NPC/Amanda.md",
-    "NPC/Loznoth Bronzemane.md",
-    "Chapters/Chapter 0 - Prologue.md",
-    "Events/The Fall of Bryndemere.md",
-    "Chapters/Chapter 2.md",
-    "Chapters/Chapter 1.md",
-    "Pictures/Lyra screenshot.png",
-    "Chapters",
-    "Party Members/Una.md",
-    "Party Members/Rok.md",
-    "Party Members/Bonn.md",
-    "Party Members/Æget.md",
-    "NPC/'Goblin Leader'.md",
     "NPC/Lyra.md",
-    "Organizations/Children of the Truth.md",
-    "NPC/Vilnis.md",
+    "Shortcake.md",
+    "Vosvos.md",
+    "NPC/Broxas Kane.md",
+    "Bryndemere.md",
+    "Items/Bear fur.md",
+    "Chapters/Chapter 2.md",
+    "Party Members/Sister M.md",
+    "Party Members/Booby.md",
+    "NPC/'Jacob'.md",
+    "Party Members/Æget.md",
+    "NPC/'Sir' Davis.md",
+    "Party Members/Bonn.md",
+    "Chapters/Chapter 1.md",
     "Places/Zool.jpg",
+    "Chapters",
+    "Pictures/Agæt.png",
+    "Pictures/Lyra screenshot.png",
+    "Pictures/Rok.png",
+    "Pictures/Sister M.png",
+    "Pictures/Una HF.png",
+    "Untitled.canvas",
     "Pictures/Erwin Noergaard screenshot.png",
-    "Pictures/Leonidas screenshot.png",
-    "Lyra Farrona screenshot.png",
-    "Pictures/Ileona screenshot.png",
     "Pictures/Davis screenshot.png",
+    "Pictures/CotT Cultist.png",
     "Pictures/Loznoth Bronzemane screenshot.png",
-    "Pictures/Broxas.png",
     "Pictures",
+    "Party Members",
     "Organizations",
     "Events",
-    "Places",
-    "NPC",
     "Items",
-    "Party Members"
+    "NPC",
+    "Places",
+    "Followers of bjørn"
   ]
 }
